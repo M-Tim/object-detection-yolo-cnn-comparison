@@ -1,0 +1,8 @@
+path: /home/ojfrancois/Documents/sae-audit-application-grp3/learning_model/setup/../data_output
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+- Cube
+- Cylindre

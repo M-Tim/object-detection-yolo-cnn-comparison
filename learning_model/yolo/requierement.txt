@@ -1,0 +1,19 @@
+Yolov11:
+pip install ultralytics
+pip install ultralytics==8.4.10
+
+Pythorch CPU:
+pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+
+Pytorch GPU:
+pip3 install torch torchvision torchaudio
+
+pip install label-studio
+
+pip install opencv-python
+
+pip install numpy
+
+pip install pathlib
+
+pip install pyrealsense2
